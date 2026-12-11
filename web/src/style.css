@@ -1,0 +1,39 @@
+:root {
+  color: #172521;
+  background: #edf2ef;
+  font: 16px system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: clamp(16px, 7vw, 72px);
+}
+
+main {
+  max-width: 580px;
+  margin: 0 auto;
+  padding: clamp(20px, 5vw, 42px);
+  border: 1px solid #d5e0da;
+  border-radius: 14px;
+  background: white;
+}
+
+h1 {
+  margin: 0 0 22px;
+  font-size: clamp(28px, 6vw, 46px);
+  letter-spacing: -.04em;
+}
+
+h2 {
+  font-size: 15px;
+}
+
+p {
+  margin-bottom: 0;
+  color: #17684f;
+  font-size: 20px;
+}
+
+.error {
+  color: #9c2f23;
+}
